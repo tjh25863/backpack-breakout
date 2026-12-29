@@ -1,0 +1,31 @@
+# Godot cache & local exports
+.godot/
+web_build/
+*.translation
+
+# Dev-only MCP plugin & local logs/shortcuts
+addons/godot_ai/
+debug.log
+*.lnk
+
+# Raw source assets & generated test artifacts
+originals/
+tests/*.png
+tests/*.log
+tests/*.uid
+
+# Unused legacy PNGs (optional local backups)
+assets/bags.png
+assets/bags.png.import
+assets/new_gear.png
+assets/new_gear.png.import
+assets/parchment_tex.png
+assets/parchment_tex.png.import
+assets/shop_bg.png
+assets/shop_bg.png.import
+assets/ui_icons.png
+assets/ui_icons.png.import
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
