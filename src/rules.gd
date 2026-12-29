@@ -303,7 +303,7 @@ func elite_kinds():
 func elite_count():
 	return roundi(ELITE_COUNTS[wave]*diff_info().cnt)
 
-const BOSS_HP={6:1250,13:11500,7:52000}
+const BOSS_HP={6:2200,13:11500,7:52000}
 const FINAL_HEALTH=1200
 
 func swarm_health(seconds):

@@ -128,7 +128,7 @@ func run():
 			var n_beetles=[1,1,2,2,2,3,3,2,3,2][w]+(1 if d>0 and w>=2 else 0)
 			assert(g.beetle_times.size()==n_beetles)
 			if w in [4,7,9]:
-				var expected={4:1250,7:11500,9:52000}[w]*[1.0,1.50,1.35][d]
+				var expected={4:2200,7:11500,9:52000}[w]*[1.0,1.50,1.35][d]
 				assert(g.boss.maxh==roundi(expected))
 				print("Boss ",d," W",w+1," ",g.boss.maxh)
 			if w==9:
